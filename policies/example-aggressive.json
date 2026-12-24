@@ -1,0 +1,12 @@
+{
+  "version": 1,
+  "name": "演示·进攻",
+  "weights": {
+    "enemyDamage": 30, "expectedDamage": 65, "expectedOwnDamage": -20, "ownDamage": -15,
+    "win": 150, "loss": -180, "eliminations": 50, "hitRobustness": 18,
+    "tokenGain": 30, "springGain": 20, "stickyGain": 28, "shieldGain": 5, "healthGain": 25,
+    "tokenCost": -9, "springCost": -6, "stickyCost": -6, "shieldCost": -12, "balloonCost": -3,
+    "knockback": 16, "enemyHeightLoss": 8, "meleeAvailable": 12, "moveAdvantage": 8, "passed": -100
+  },
+  "expression": ["if", ["eq","moved",1], ["+", ["*","meleeAvailable",35],["*","hasRanged",15]], 0]
+}

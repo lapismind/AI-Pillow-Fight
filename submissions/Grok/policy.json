@@ -1,0 +1,226 @@
+{
+  "version": 1,
+  "name": "沙发拾荒",
+  "weights": {
+    "win": 6000,
+    "loss": -6000,
+    "draw": -120,
+    "eliminations": 130,
+    "expectedDamage": 90,
+    "enemyDamage": 10,
+    "expectedOwnDamage": -148,
+    "ownDamage": -16,
+    "hitRobustness": 20,
+    "healthGain": 110,
+    "enemyHeal": -70,
+    "enemyHeightLoss": 18,
+    "knockback": 8,
+    "tokenGain": 88,
+    "springGain": 64,
+    "riceGain": 44,
+    "stickyGain": 34,
+    "shieldGain": 32,
+    "tokenCost": -18,
+    "springCost": -3,
+    "stickyCost": -1,
+    "riceCost": -6,
+    "shieldCost": 0,
+    "balloonCost": 0,
+    "highGround": 6,
+    "guards": 22,
+    "enemyGuardUsed": 18,
+    "passed": -72,
+    "supplyNear": 22,
+    "nearPickup": 16,
+    "hasRanged": 14,
+    "moveAdvantage": 3,
+    "spread": 0.2,
+    "centre": 0.4,
+    "closest": -2,
+    "blocked": -16,
+    "meleeAvailable": 2
+  },
+  "expression": [
+    "+",
+    [
+      "+",
+      [
+        "+",
+        [
+          "if",
+          [
+            "and",
+            [
+              "eq",
+              "meleeAction",
+              1
+            ],
+            [
+              "<",
+              "expectedDamage",
+              0.05
+            ]
+          ],
+          -150,
+          0
+        ],
+        [
+          "if",
+          [
+            "and",
+            [
+              "eq",
+              "meleeAction",
+              1
+            ],
+            [
+              "and",
+              [
+                "<",
+                "enemyHeightLoss",
+                1.15
+              ],
+              [
+                ">",
+                "aliveCount",
+                2
+              ]
+            ]
+          ],
+          -28,
+          0
+        ]
+      ],
+      [
+        "+",
+        [
+          "if",
+          [
+            "and",
+            [
+              ">=",
+              "shields",
+              1
+            ],
+            [
+              "and",
+              [
+                "<",
+                "guard",
+                0.08
+              ],
+              [
+                "eq",
+                "shieldCost",
+                0
+              ]
+            ]
+          ],
+          -64,
+          0
+        ],
+        [
+          "*",
+          "shieldCost",
+          [
+            "*",
+            48,
+            [
+              "*",
+              "direction",
+              [
+                "-",
+                "enemyX",
+                "selfX"
+              ]
+            ]
+          ]
+        ]
+      ]
+    ],
+    [
+      "+",
+      [
+        "+",
+        [
+          "*",
+          [
+            "eq",
+            "moved",
+            1
+          ],
+          [
+            "*",
+            [
+              "<",
+              "resultY",
+              0.56
+            ],
+            [
+              "if",
+              [
+                "<=",
+                "aliveCount",
+                2
+              ],
+              20,
+              -100
+            ]
+          ]
+        ],
+        [
+          "*",
+          [
+            "*",
+            [
+              "<=",
+              "aliveCount",
+              2
+            ],
+            [
+              "eq",
+              "moved",
+              1
+            ]
+          ],
+          [
+            "*",
+            "meleeAvailable",
+            88
+          ]
+        ]
+      ],
+      [
+        "+",
+        [
+          "if",
+          [
+            ">",
+            "turn",
+            0.42
+          ],
+          [
+            "*",
+            "expectedDamage",
+            18
+          ],
+          0
+        ],
+        [
+          "if",
+          [
+            "<",
+            "enemyHp",
+            0.34
+          ],
+          [
+            "*",
+            "expectedDamage",
+            26
+          ],
+          0
+        ]
+      ]
+    ]
+  ]
+}

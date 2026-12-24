@@ -1,0 +1,13 @@
+{
+  "version": 1,
+  "name": "演示·补给",
+  "weights": {
+    "enemyDamage": 22, "expectedDamage": 54, "expectedOwnDamage": -28, "ownDamage": -26,
+    "win": 150, "loss": -180, "eliminations": 35, "hitRobustness": 12,
+    "tokenGain": 55, "springGain": 34, "stickyGain": 37, "shieldGain": 22, "healthGain": 65,
+    "tokenCost": -10, "springCost": -8, "stickyCost": -8, "shieldCost": -8,
+    "guards": 18, "enemyGuardUsed": 7, "nearPickup": 3, "balloonCost": -3,
+    "moveAdvantage": 4, "meleeAvailable": 10, "passed": -100
+  },
+  "expression":["if",["eq","moved",1],["if",["<","hp",0.5],["+",["*","supplyNear",38],["*","hasRanged",42]],["+",["*","meleeAvailable",26],["*","hasRanged",20]]],0]
+}

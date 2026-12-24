@@ -1,0 +1,25 @@
+AI 枕头大战 / AI Pillow Fight — 非官方非商业同人项目
+
+玩法灵感：Disney / Sarbakan, Mickey and Friends in Pillow Fight
+https://www.moddb.com/games/mickey-friends-in-pillow-fight
+本项目独立实现，不含该游戏原始源码、图像、声音。
+
+角色原设计参考：ZipZipPipe
+AI娘化：https://www.pixiv.net/artworks/148186519
+大AI和小AI们：https://www.bilibili.com/video/BV1tE9XBbErS/
+“亿万”身家的她们（开放分享及再创作说明）：https://www.bilibili.com/video/BV1bARXBYEZz/
+本项目公开的64张动作 WebP 为新生成/改绘的游戏动作差分，不是原作者原图或原视频截帧。
+已核对 ZipZipPipe 本人公开视频描述，说明允许图片开放再创作。其他角色未核实统一标准协议，仅沿用原作者公开分享、再创作、署名与非商业使用条件，不把原角色原作改标为 CC0、MIT 或本项目自有许可。
+
+DeepSeek 鲸鱼娘原始角色：上善无形（https://b23.tv/Kn7yvnF）
+DeepSeek 女仆二次设计：ZipZipPipe
+ZipZipPipe 在《大AI和小AI们》视频简介中明确说明鲸鱼娘依据 CC BY-NC-SA 4.0 非商业使用，改编同协议授权。其《别了，V4 Pro》亦保留同样声明：
+https://www.bilibili.com/list/4168597?bvid=BV1ggYj6jEMG&oid=117250778471231
+许可出处：https://creativecommons.org/licenses/by-nc-sa/4.0/
+本项目 DeepSeek 差分保留完整署名链并按同一协议共享。
+
+参考索引（只注明，不转载原始素材）：https://github.com/shuaizenge/ai-girls
+来源核查：https://github.com/shuaizenge/ai-girls/blob/main/NOTICE.md
+名称和商标归各自权利人，不代表厂商或原作者官方认可。
+
+项目自有游戏代码、冻结策略及新生成动作差分、客厅、道具家具等贡献，在创作者有权许可的范围内以 CC BY-NC-SA 4.0 共享。第三方原始角色设定、商标、图像和音频等不由本仓重新许可。此发行不包含音乐、原视频音频、第三方录音、原始素材库。

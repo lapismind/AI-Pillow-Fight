@@ -1,0 +1,147 @@
+{
+  "version": 1,
+  "name": "DeepSeek Final Shield",
+  "weights": {
+    "enemyDamage": 25,
+    "ownDamage": -18,
+    "expectedDamage": 77.116,
+    "expectedOwnDamage": -22,
+    "hitRobustness": 15,
+    "meleeAvailable": 6.5172,
+    "healthGain": 166.6374,
+    "enemyHeal": -15,
+    "win": 300,
+    "eliminations": 52.4571,
+    "loss": -400,
+    "draw": 15.9595,
+    "tokenCost": -12,
+    "balloonCost": -5.3656,
+    "passed": 119.2824,
+    "moveAdvantage": 8.0678,
+    "springCost": -8,
+    "stickyCost": -1.1812,
+    "shieldCost": -10,
+    "guards": 22,
+    "riceCost": -6.1058,
+    "riceGain": 55.2164,
+    "enemyGuardUsed": 10,
+    "enemyStuck": 9,
+    "springGain": 92.9195,
+    "stickyGain": 30,
+    "shieldGain": 14.973,
+    "knockback": 20,
+    "enemyHeightLoss": 12,
+    "tokenGain": 36.1945,
+    "balloonGain": 10,
+    "highGround": 6.0069,
+    "nearPickup": 13.0633,
+    "spread": -3.6008,
+    "closest": -3,
+    "centre": 1.4
+  },
+  "expression": [
+    "+",
+    [
+      "+",
+      [
+        "if",
+        [
+          "and",
+          [
+            "eq",
+            "enemyDamage",
+            0
+          ],
+          [
+            "eq",
+            "moved",
+            1
+          ]
+        ],
+        [
+          "if",
+          [
+            "<",
+            "hp",
+            0.4
+          ],
+          [
+            "+",
+            [
+              "*",
+              "supplyNear",
+              42
+            ],
+            [
+              "*",
+              "hasRanged",
+              40
+            ]
+          ],
+          [
+            "+",
+            [
+              "*",
+              "meleeAvailable",
+              30
+            ],
+            [
+              "*",
+              "hasRanged",
+              18
+            ]
+          ]
+        ],
+        0
+      ],
+      [
+        "if",
+        [
+          "and",
+          [
+            "eq",
+            "meleeAction",
+            1
+          ],
+          [
+            "eq",
+            "enemyDamage",
+            0
+          ]
+        ],
+        -50,
+        0
+      ]
+    ],
+    [
+      "if",
+      [
+        "eq",
+        "shieldCost",
+        1
+      ],
+      [
+        "+",
+        1000,
+        [
+          "*",
+          200,
+          [
+            ">",
+            [
+              "*",
+              "direction",
+              [
+                "-",
+                "enemyX",
+                "selfX"
+              ]
+            ],
+            0
+          ]
+        ]
+      ],
+      0
+    ]
+  ]
+}

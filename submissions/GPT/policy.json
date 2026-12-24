@@ -1,0 +1,215 @@
+{
+  "version": 1,
+  "name": "GPT · 藏锋",
+  "weights": {
+    "expectedDamage": 100,
+    "enemyDamage": 9,
+    "hitRobustness": 3,
+    "ownDamage": -123,
+    "enemyHeal": -137,
+    "healthGain": 294,
+    "win": 4000,
+    "loss": -7000,
+    "draw": -40,
+    "eliminations": 73,
+    "enemyGuardUsed": 61,
+    "tokenCost": -13,
+    "riceCost": -7,
+    "springCost": -24,
+    "stickyCost": -3,
+    "guards": 520,
+    "shieldCost": -122,
+    "tokenGain": 125,
+    "stickyGain": 80,
+    "riceGain": 102,
+    "springGain": 210,
+    "shieldGain": 180,
+    "supplyNear": 12,
+    "nearPickup": 3,
+    "centre": 15,
+    "meleeAction": -1,
+    "moved": 24
+  },
+  "expression": [
+    "+",
+    [
+      "if",
+      "moved",
+      [
+        "+",
+        [
+          "+",
+          [
+            "if",
+            [
+              ">",
+              "resultY",
+              0.9
+            ],
+            [
+              "if",
+              [
+                "and",
+                [
+                  ">",
+                  "aliveCount",
+                  2
+                ],
+                [
+                  "<",
+                  "turn",
+                  0.52
+                ]
+              ],
+              153,
+              74
+            ],
+            0
+          ],
+          [
+            "if",
+            [
+              ">",
+              "resultY",
+              0.76
+            ],
+            98,
+            0
+          ]
+        ],
+        [
+          "if",
+          [
+            "and",
+            [
+              ">",
+              "aliveCount",
+              2
+            ],
+            [
+              "<",
+              "turn",
+              0.52
+            ]
+          ],
+          [
+            "+",
+            [
+              "*",
+              -2,
+              "moveAdvantage"
+            ],
+            [
+              "*",
+              19,
+              "meleeAvailable"
+            ]
+          ],
+          [
+            "+",
+            [
+              "if",
+              [
+                "and",
+                "meleeAvailable",
+                [
+                  "or",
+                  "hasRanged",
+                  [
+                    ">",
+                    "hp",
+                    0.08
+                  ]
+                ]
+              ],
+              [
+                "+",
+                [
+                  "+",
+                  128,
+                  [
+                    "if",
+                    [
+                      "<=",
+                      "enemyHp",
+                      0.2
+                    ],
+                    214,
+                    0
+                  ]
+                ],
+                [
+                  "*",
+                  104,
+                  "hp"
+                ]
+              ],
+              0
+            ],
+            [
+              "if",
+              [
+                "and",
+                [
+                  "or",
+                  "stickies",
+                  "rice"
+                ],
+                [
+                  "<",
+                  "spread",
+                  1
+                ]
+              ],
+              93,
+              0
+            ]
+          ]
+        ]
+      ],
+      0
+    ],
+    [
+      "+",
+      [
+        "+",
+        [
+          "*",
+          -85,
+          [
+            "*",
+            [
+              "-",
+              "aliveCount",
+              2
+            ],
+            "ownDamage"
+          ]
+        ],
+        [
+          "*",
+          36,
+          [
+            "*",
+            "enemyHp",
+            "expectedDamage"
+          ]
+        ]
+      ],
+      [
+        "if",
+        "shieldCost",
+        [
+          "*",
+          "direction",
+          [
+            "-",
+            "enemyX",
+            "selfX"
+          ]
+        ],
+        0
+      ]
+    ]
+  ]
+}

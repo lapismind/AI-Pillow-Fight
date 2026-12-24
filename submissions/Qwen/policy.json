@@ -1,0 +1,205 @@
+{
+  "version": 1,
+  "name": "Qwen-kite",
+  "weights": {
+    "win": 3000,
+    "loss": -3000,
+    "draw": -4,
+    "eliminations": 150,
+    "expectedDamage": 90,
+    "expectedOwnDamage": -60,
+    "enemyDamage": 25,
+    "ownDamage": -25,
+    "hitRobustness": 12,
+    "healthGain": 40,
+    "enemyHeal": -20,
+    "meleeAvailable": 5,
+    "hasRanged": 6,
+    "tokenGain": 45,
+    "springGain": 30,
+    "stickyGain": 28,
+    "riceGain": 22,
+    "shieldGain": 14,
+    "tokenCost": -10,
+    "springCost": -6,
+    "stickyCost": -5,
+    "riceCost": -8,
+    "shieldCost": -8,
+    "balloonCost": -1,
+    "guards": 15,
+    "enemyGuardUsed": 6,
+    "knockback": 15,
+    "enemyHeightLoss": 14,
+    "highGround": 8,
+    "moveAdvantage": 8,
+    "nearPickup": 10,
+    "supplyNear": 6,
+    "closest": -2,
+    "centre": 1.5,
+    "spread": -0.5,
+    "blocked": -10,
+    "passed": -60
+  },
+  "expression": [
+    "+",
+    [
+      "+",
+      [
+        "+",
+        [
+          "if",
+          [
+            "<",
+            "hp",
+            0.45
+          ],
+          [
+            "+",
+            [
+              "*",
+              "healthGain",
+              60
+            ],
+            [
+              "+",
+              [
+                "*",
+                "supplyNear",
+                40
+              ],
+              [
+                "+",
+                [
+                  "*",
+                  "nearPickup",
+                  12
+                ],
+                [
+                  "-",
+                  [
+                    "*",
+                    "meleeAction",
+                    25
+                  ],
+                  [
+                    "*",
+                    "expectedDamage",
+                    30
+                  ]
+                ]
+              ]
+            ]
+          ],
+          [
+            "*",
+            "healthGain",
+            10
+          ]
+        ],
+        [
+          "if",
+          [
+            "and",
+            [
+              "<",
+              [
+                "+",
+                "enemyDamage",
+                "expectedDamage"
+              ],
+              0.05
+            ],
+            [
+              ">",
+              [
+                "+",
+                [
+                  "+",
+                  "tokenCost",
+                  "springCost"
+                ],
+                [
+                  "+",
+                  "stickyCost",
+                  "riceCost"
+                ]
+              ],
+              0
+            ]
+          ],
+          -45,
+          0
+        ]
+      ],
+      [
+        "if",
+        [
+          "and",
+          [
+            ">",
+            "turn",
+            0.6
+          ],
+          [
+            ">",
+            "aliveCount",
+            2.5
+          ]
+        ],
+        [
+          "+",
+          [
+            "*",
+            "eliminations",
+            50
+          ],
+          [
+            "*",
+            "expectedDamage",
+            25
+          ]
+        ],
+        0
+      ]
+    ],
+    [
+      "+",
+      [
+        "if",
+        [
+          "<",
+          "hp",
+          "enemyHp"
+        ],
+        [
+          "-",
+          [
+            "*",
+            "spread",
+            6
+          ],
+          [
+            "*",
+            "moveAdvantage",
+            14
+          ]
+        ],
+        0
+      ],
+      [
+        "if",
+        [
+          "<",
+          "hp",
+          0.3
+        ],
+        [
+          "*",
+          "ownDamage",
+          -40
+        ],
+        0
+      ]
+    ]
+  ]
+}

@@ -1,0 +1,226 @@
+{
+  "version": 1,
+  "name": "Gemini",
+  "weights": {
+    "win": 8000,
+    "loss": -8000,
+    "draw": -600,
+    "passed": 0,
+    "expectedDamage": 135,
+    "enemyDamage": 18,
+    "expectedOwnDamage": -175,
+    "ownDamage": -45,
+    "hitRobustness": 30,
+    "eliminations": 220,
+    "enemyGuardUsed": 88,
+    "enemyHeal": -25,
+    "meleeAction": -15,
+    "knockback": 15,
+    "enemyHeightLoss": 32,
+    "healthGain": 155,
+    "tokenGain": 145,
+    "springGain": 195,
+    "riceGain": 125,
+    "stickyGain": 75,
+    "shieldGain": 150,
+    "tokenCost": -40,
+    "springCost": -28,
+    "riceCost": -38,
+    "stickyCost": -20,
+    "shieldCost": -10,
+    "guards": 35,
+    "balloonCost": -4,
+    "supplyNear": 22,
+    "nearPickup": 12,
+    "spread": 2,
+    "moveAdvantage": 0,
+    "highGround": 0,
+    "meleeAvailable": -12,
+    "hasRanged": 10,
+    "closest": -2,
+    "centre": 0
+  },
+  "expression": [
+    "+",
+    [
+      "+",
+      [
+        "if",
+        [
+          ">=",
+          "guards",
+          0.45
+        ],
+        [
+          "+",
+          [
+            "if",
+            "balloons",
+            145,
+            340
+          ],
+          [
+            "*",
+            "direction",
+            [
+              "*",
+              [
+                "-",
+                0.5,
+                "selfX"
+              ],
+              28
+            ]
+          ]
+        ],
+        0
+      ],
+      [
+        "if",
+        "moved",
+        [
+          "+",
+          [
+            "if",
+            [
+              "<",
+              "centre",
+              0.08
+            ],
+            [
+              "+",
+              [
+                "*",
+                "aliveCount",
+                24
+              ],
+              [
+                "*",
+                [
+                  "-",
+                  1,
+                  "hp"
+                ],
+                75
+              ]
+            ],
+            [
+              "if",
+              [
+                "<",
+                "resultY",
+                0.6
+              ],
+              -52,
+              [
+                "*",
+                [
+                  "<",
+                  "resultY",
+                  0.85
+                ],
+                26
+              ]
+            ]
+          ],
+          [
+            "*",
+            "meleeAvailable",
+            [
+              "-",
+              135,
+              [
+                "*",
+                "enemyHp",
+                145
+              ]
+            ]
+          ]
+        ],
+        0
+      ]
+    ],
+    [
+      "+",
+      [
+        "if",
+        [
+          "<",
+          "aliveCount",
+          3
+        ],
+        [
+          "+",
+          [
+            "*",
+            "expectedDamage",
+            65
+          ],
+          [
+            "+",
+            [
+              "*",
+              "expectedOwnDamage",
+              115
+            ],
+            [
+              "*",
+              "moveAdvantage",
+              45
+            ]
+          ]
+        ],
+        0
+      ],
+      [
+        "+",
+        [
+          "*",
+          "expectedDamage",
+          [
+            "+",
+            [
+              "*",
+              [
+                "-",
+                1,
+                "enemyHp"
+              ],
+              55
+            ],
+            [
+              "*",
+              "turn",
+              95
+            ]
+          ]
+        ],
+        [
+          "+",
+          [
+            "*",
+            "healthGain",
+            [
+              "*",
+              [
+                "-",
+                1,
+                "hp"
+              ],
+              140
+            ]
+          ],
+          [
+            "*",
+            "airstrike",
+            [
+              "*",
+              "balloons",
+              -95
+            ]
+          ]
+        ]
+      ]
+    ]
+  ]
+}
