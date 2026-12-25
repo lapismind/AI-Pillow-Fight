@@ -4,7 +4,9 @@
 - `first-run/seed-plan.json` 与 `seed-plan.sha256`：赛事开始前生成的随机种子计划、原始 SHA-256 承诺，赛事已结束后公开。
 - `first-run/Replay-SHA256SUMS.txt`：16 份原始回放文件各自的 SHA-256。
 - `first-run/verify-original.mjs`：从原赛事主持脚本移植的只读核验版本，采用仓库内冻结规则与选手策略，核验种子计划、座次、首发、每个行动及最终状态，再重算积分与晋级。
-- `selected-for-video/`：视频使用的独立、事后筛选的三人决赛加时重跑。沿用首局淘汰 GPT 后原规则的加时方式、原选手策略和裁判；不是首次正式比赛的第 2–5 场，不替代其原始档案，也不用于重新计算比赛结果。
+- `selected-for-video/`：此前独立、事后筛选的三人决赛加时选片（历史版本，视频最终未采用）。沿用首局淘汰 GPT 后原规则的加时方式、原选手策略和裁判；不是首次正式比赛的第 2–5 场，不替代其原始档案，也不用于重新计算比赛结果。
+
+- `selected-four-player-video/`：最终视频选用的完整四人决赛复跑，一场决出唯一幸存者，不进入加时；与首次正式比赛和历史三人选片均独立。
 
 ## 原始结果
 
@@ -19,6 +21,7 @@ B 组：Claude 4 | Grok 2 | Gemini 1 | Qwen 1。
 ```sh
 node replays/tournament-2026-12-24/first-run/verify-original.mjs
 node tools/play-submissions.mjs verify replays/tournament-2026-12-24/selected-for-video/Final-Selected-Overtime.json
+node tools/play-submissions.mjs verify replays/tournament-2026-12-24/selected-four-player-video/Final-Selected-FourPlayers.json
 ```
 
 回放可从游戏中的“打开回放”直接载入。浏览首场：`first-run/replays/Final-01.json`。本次为娱乐向比赛，不是严谨的模型能力测评或统计基准。

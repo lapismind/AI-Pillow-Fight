@@ -30,7 +30,7 @@ node tools/play-submissions.mjs verify replays/demo.json
 - B组：Claude 4、Grok 2、Gemini 1、Qwen 1；Claude、Grok 晋级。
 - 决赛：首局及四次加赛，**Claude 冠军**。
 
-[首次比赛完整回放、比赛前的种子承诺和复现核验脚本](replays/tournament-2026-12-24/README.md) 已在赛后归档。视频选用的独立复跑加时与首次正式比赛记录分别存放。本仓库不含训练缓存、模型聊天、账户配置或 API 凭据。
+[首次比赛完整回放、比赛前的种子承诺和复现核验脚本](replays/tournament-2026-12-24/README.md) 已在赛后归档。视频选用的完整四人独立复跑、历史三人加时选片与首次正式比赛记录分别存放。本仓库不含训练缓存、模型聊天、账户配置或 API 凭据。
 
 ## 美术、授权 / Credits & license
 玩法灵感：Disney / Sarbakan。角色原设参考 **ZipZipPipe**（[AI娘化](https://www.pixiv.net/artworks/148186519)、[大AI和小AI们](https://www.bilibili.com/video/BV1tE9XBbErS/)、[开放再创作说明](https://www.bilibili.com/video/BV1bARXBYEZz/)），DeepSeek 鲸鱼娘原型另署名 **上善无形**（[原始出处](https://b23.tv/Kn7yvnF)）。
