@@ -1,0 +1,401 @@
+{
+  "version": 1,
+  "rulesVersion": "2.2.5",
+  "seed": 1441447303,
+  "options": {
+    "names": [
+      "Gemini",
+      "Claude",
+      "Grok"
+    ],
+    "first": 2,
+    "seatSwap": true,
+    "qualify": 2
+  },
+  "actions": [
+    {
+      "kind": "balloon",
+      "platform": "center",
+      "x": 1015
+    },
+    {
+      "kind": "pass"
+    },
+    {
+      "kind": "balloon",
+      "platform": "floor",
+      "x": 1758
+    },
+    {
+      "kind": "pass"
+    },
+    {
+      "kind": "melee",
+      "direction": 1,
+      "charge": 15
+    },
+    {
+      "kind": "balloon",
+      "platform": "leftSofa",
+      "x": 385
+    },
+    {
+      "kind": "pass"
+    },
+    {
+      "kind": "balloon",
+      "platform": "rightSofa",
+      "x": 1415
+    },
+    {
+      "kind": "throw",
+      "weapon": "rice",
+      "direction": -1,
+      "angle": 15,
+      "power": 65
+    },
+    {
+      "kind": "melee",
+      "direction": 1,
+      "charge": 15
+    },
+    {
+      "kind": "balloon",
+      "platform": "floor",
+      "x": 1100
+    },
+    {
+      "kind": "throw",
+      "weapon": "rice",
+      "direction": -1,
+      "angle": 55,
+      "power": 20
+    },
+    {
+      "kind": "balloon",
+      "platform": "leftSofa",
+      "x": 385
+    },
+    {
+      "kind": "pass"
+    },
+    {
+      "kind": "melee",
+      "direction": 1,
+      "charge": 15
+    },
+    {
+      "kind": "balloon",
+      "platform": "leftSofa",
+      "x": 463
+    },
+    {
+      "kind": "melee",
+      "direction": -1,
+      "charge": 100
+    },
+    {
+      "kind": "balloon",
+      "platform": "rightInner",
+      "x": 1425
+    },
+    {
+      "kind": "shield",
+      "direction": -1
+    },
+    {
+      "kind": "pass"
+    },
+    {
+      "kind": "balloon",
+      "platform": "center",
+      "x": 785
+    },
+    {
+      "kind": "throw",
+      "weapon": "token",
+      "direction": -1,
+      "angle": 15,
+      "power": 20
+    },
+    {
+      "kind": "balloon",
+      "platform": "rightSofa",
+      "x": 1415
+    },
+    {
+      "kind": "throw",
+      "weapon": "token",
+      "direction": -1,
+      "angle": 15,
+      "power": 40
+    },
+    {
+      "kind": "balloon",
+      "platform": "left",
+      "x": 120
+    },
+    {
+      "kind": "pass"
+    },
+    {
+      "kind": "balloon",
+      "platform": "floor",
+      "x": 1485
+    },
+    {
+      "kind": "melee",
+      "direction": -1,
+      "charge": 15
+    },
+    {
+      "kind": "balloon",
+      "platform": "rightSofa",
+      "x": 1290
+    },
+    {
+      "kind": "pass"
+    },
+    {
+      "kind": "balloon",
+      "platform": "rightInner",
+      "x": 1425
+    },
+    {
+      "kind": "airstrike",
+      "weapon": "spring",
+      "x": 1509
+    },
+    {
+      "kind": "melee",
+      "direction": -1,
+      "charge": 15
+    },
+    {
+      "kind": "balloon",
+      "platform": "center",
+      "x": 785
+    },
+    {
+      "kind": "pass"
+    },
+    {
+      "kind": "balloon",
+      "platform": "floor",
+      "x": 315
+    },
+    {
+      "kind": "throw",
+      "weapon": "rice",
+      "direction": -1,
+      "angle": 85,
+      "power": 25
+    },
+    {
+      "kind": "balloon",
+      "platform": "center",
+      "x": 863
+    },
+    {
+      "kind": "melee",
+      "direction": -1,
+      "charge": 75
+    },
+    {
+      "kind": "balloon",
+      "platform": "center",
+      "x": 977
+    },
+    {
+      "kind": "melee",
+      "direction": -1,
+      "charge": 100
+    },
+    {
+      "kind": "balloon",
+      "platform": "center",
+      "x": 942
+    },
+    {
+      "kind": "throw",
+      "weapon": "rice",
+      "direction": -1,
+      "angle": 15,
+      "power": 100
+    },
+    {
+      "kind": "balloon",
+      "platform": "floor",
+      "x": 1100
+    },
+    {
+      "kind": "throw",
+      "weapon": "rice",
+      "direction": -1,
+      "angle": 85,
+      "power": 20
+    },
+    {
+      "kind": "melee",
+      "direction": -1,
+      "charge": 100
+    },
+    {
+      "kind": "throw",
+      "weapon": "rice",
+      "direction": 1,
+      "angle": 15,
+      "power": 20
+    }
+  ],
+  "stateHashes": [
+    "9e445fe7b9f53c5842268f7af04a777f0b76c4f28ae0f9ec7978bf4b1c8131c0",
+    "39fcd362764fa4755a09fc1d19b15dceca6793f005c5ba68d2ac0d7f7eeb3c96",
+    "c8862aa79dd0d4ba4aeed1f9029a7760d235d26c3fcfd2d030008fd8b1124eb9",
+    "64353a89644f7c3bf0fbe9c78fcaa3f425d5f82ed8b6a9ef72cceb74fd742418",
+    "76211c5779f0b0d17699bf000469924c08f9ac13420ee0b86ab062ef68233136",
+    "ffd22c01682a4af1d3f2b208e3eb5ce76ce5aceb403ec099459c84fe1b20f951",
+    "2eea3ad12b6d9be7363389081135df30385fedf77d2c955e6dd62e3a034eae98",
+    "8934007cbb307bc4955c7bddadc4b17ed283090dfecdcaf0ceddc13faa62edbe",
+    "54f3b254b01d35eea0767b0a8e66e1488757db5fc23224167b7af5037c7a53ff",
+    "ec0d7cf959e3ae48c2200afc793973023c4e70d0c9d4f50d99a18c6ca31f6c5b",
+    "d9c960934fb5fb6d9de6d74d5d3c7b47efb8998e46da4dc06857116e88a60431",
+    "80e1f525ef4fd75cc68dac30ca4e33f000964912331ac4c4823ab0edcdc56720",
+    "63872d1f0ada4dc4ecbae57ce3ed83d15abfd1004ac95d80ea159aa7ebb9453b",
+    "7d06861a652d6648075b499506f47e3b737e330215ee77b68168af0afd8af3d7",
+    "a5d08d55b8f594d21d7de82c4047b580185be6349b15b7667bb8483cf7ae58d7",
+    "3dfe7a1d13d4dca1ea145dc9bdc21a264a4ff63dc3421ace081ebc62b70771fd",
+    "0d8fd726a23ac2b05b2ad21df9cf025b116544996171c6f8d57f8c7d74ad7ffc",
+    "5183d6f523e4c12ba73e873d6f0942439ba1f06a50380192fa2b4557ed2feee6",
+    "76d72f1cd0098110211019a7353b2ebe8f355373097e462fe09b4187ea5d19f4",
+    "415b3a3b27b70230e086d11dcc86b5b86322ecc6ab1663219a9e4a4353720229",
+    "76333b43cfad91cbdd4d9e2b218d8f3d347d09f88369b04d76b03ca60a62029f",
+    "fcafd8fb3a8f37d1d32e32934dee6a8db833749d4501d394800854a6109c48e3",
+    "2aa0076902f28a2457a95061c3de59da12b74fc8b232abc5f41b578a383ee8b7",
+    "746480b60872a0ecc57e305abf7d419e15f68be0fab53a83c43392807a41a476",
+    "724e9908256e0aeabf6969bb62ee9aa853b7e5f46f43990695149f3eb712823e",
+    "1f8015fbf54f5f79596e530b1012b0bb6dc93694f8efcd4bcadcca87f72486cb",
+    "3872a6b2179890551e3ace76d87db2aa1d22c1cf3bb4ef444d29ea5a4018ab6b",
+    "0213bcf07328bddf8de5e4f7f0f569a07147c3ca0f2e5b5d22bc42db389d4538",
+    "3a7615b1374a2a21f89048cb0aa4cce8f64f7bc22955abf1256ff2a6ca461a50",
+    "f70a77aebcb36c6ea1e498ddaf076e259cd1113b399c6257aa6377788a2ad594",
+    "e2a42c8804c62b423ede71fdf2789b0e19ddd0c3f6f04c3f7a1bad152fac9db1",
+    "4e4c867903a529ed6f97250d15f07e7c5f62355d57ffae00657c4d200b288cf9",
+    "b3838fc9c1711ac630a5ffdf2819d90a3215fe599fd6a747731fa65306e21df5",
+    "fcddd604948d28daf16105fa33f4e5de327c8641a1af3c7a28b077cfe053aec7",
+    "d92afd72a50b0b48a92f468b5c2c79f25a16b88d89b393977a22ac8ff38e7bcb",
+    "b365f261de275cd8a2e96e4d48b0321bc0047715b369e53464f59df6d0aac1d8",
+    "03f65b248f54823b3288564601c0f5d2c571f211d9375285ab092e582a11f584",
+    "b6007ccbddc7199c9defbdeba750a6c16747e8f697d88acfd876eb8c17ff269a",
+    "da3be76a8672d42e03542e3a7b43f3cf9b1e5d1891ccffdf0aac2a4375a8dfa0",
+    "0f8180d48bcaa0d544ff246bca3023c9ed9c4e8c5c0b2f430ef1c6510efe4ebb",
+    "949b07f6c48413a16945a65c7e5e0104c79010ffe635154872b560ace076071d",
+    "343af6f3e7c7b5641dc28ca6ae25b1ada2d1587a6820373820a041aeca556daf",
+    "393e7e1a446180017c665307022b40f314a8f0d6d5a1e6468823ace5c1bc6673",
+    "a87bc99f203375a22858c72dd672aaf628d31cc9ab45e7cacb3d68ddf4310bb8",
+    "a68ea43f131b7e87e3ad449cdb2822a8a1fd57de543468c6e57b84fe1b8c3103",
+    "a553d86cfa65355101ac0165de78e2958f6c109f12a9bbaffebfb32b9053dbe5",
+    "c677ebc2cc43b1ce1d088be5e9156be8479d833792c72a68f47817266d15d78a",
+    "200a56862c57af9f1ed8bfa1b0bb12f8284b8f79623e5c6d5f3ff8770572f20a"
+  ],
+  "result": {
+    "winner": "draw",
+    "turn": 26,
+    "players": [
+      {
+        "id": 0,
+        "name": "Gemini",
+        "x": 815.935,
+        "y": 700,
+        "hp": 56,
+        "maxHp": 100,
+        "balloons": 1,
+        "tokens": 1,
+        "springs": 0,
+        "stickies": 0,
+        "shields": 0,
+        "rice": 0,
+        "guard": 30,
+        "guardDirection": -1,
+        "stuck": 0,
+        "damageDealt": 71,
+        "alive": true
+      },
+      {
+        "id": 1,
+        "name": "Claude",
+        "x": 1100,
+        "y": 830,
+        "hp": 9,
+        "maxHp": 100,
+        "balloons": 0,
+        "tokens": 0,
+        "springs": 0,
+        "stickies": 0,
+        "shields": 0,
+        "rice": 0,
+        "guard": 0,
+        "guardDirection": 1,
+        "stuck": 0,
+        "damageDealt": 55,
+        "alive": true
+      },
+      {
+        "id": 2,
+        "name": "Grok",
+        "x": 1051,
+        "y": 830,
+        "hp": 0,
+        "maxHp": 100,
+        "balloons": 1,
+        "tokens": 0,
+        "springs": 0,
+        "stickies": 0,
+        "shields": 0,
+        "rice": 0,
+        "guard": 0,
+        "guardDirection": 1,
+        "stuck": 0,
+        "damageDealt": 86,
+        "alive": false
+      }
+    ],
+    "damage": [
+      71,
+      55,
+      86
+    ],
+    "winners": [
+      0,
+      1
+    ],
+    "placements": [
+      [
+        0,
+        1
+      ],
+      [
+        2
+      ]
+    ],
+    "qualifiers": [
+      0,
+      1
+    ],
+    "tiebreaks": [],
+    "resolved": true,
+    "resultReason": "qualified",
+    "unresolvedSlots": 0,
+    "replayCandidates": []
+  },
+  "stats": {
+    "shots": 18,
+    "hits": 13,
+    "balloonMoves": 20,
+    "damage": [
+      71,
+      55,
+      86
+    ]
+  }
+}

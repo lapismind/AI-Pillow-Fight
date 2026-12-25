@@ -1,0 +1,791 @@
+{
+  "format": "PillowFightTournament/1",
+  "rulesVersion": "2.2.5",
+  "sdk": 1,
+  "submissionCommit": "67a247bfc729bf968687df15038522f1c035e54a",
+  "engineSHA": "2e02f5671f078084756a91e3cba6a9b4a94fc799c3983449b83cdabef25ac94a",
+  "contestSHA": "4898abdfda675e8e0c03b062c1f35a5791957ddc617712aa84bd71ba4da3d3a8",
+  "policyHashes": {
+    "GPT": "6311d735e70568f2d248216b6b1af45387c8c8bd8aa41e21585836b1112c4a3b",
+    "DeepSeek": "6517a4dc0490aa74d4eb14e14c85446ec1e43d03ef6d50bfaf140abbe14931fb",
+    "Gemini": "bfb921992a6c2b0987e3cb4734d91f11ebaad16033926ab9cbc9fb420a0203c2",
+    "Claude": "27d881d32123379456623b5594f5c211358d14a14cc486ae1981f4570cac2d52",
+    "Kimi": "e91fa085725e3454a6782c68778626465cadf934c3fc847852af454e815176a8",
+    "GLM": "b4ae3c7018914c3584bf16ef3638b15e8f32f17cec663eb5475f20fc00e4c917",
+    "Qwen": "8b085f2422edc60acdff308337bc167d506675073c69bafcc980977f79b092b5",
+    "Grok": "4e88022890da0f95a351c6382fec6cf0641b7d55af7696c42d46414b7471e8b1"
+  },
+  "groups": {
+    "A": [
+      "GPT",
+      "DeepSeek",
+      "Kimi",
+      "GLM"
+    ],
+    "B": [
+      "Gemini",
+      "Qwen",
+      "Claude",
+      "Grok"
+    ]
+  },
+  "createdAt": "2026-12-24T07:14:56.861Z",
+  "attempts": {
+    "A": [
+      {
+        "seed": 3454905430,
+        "firstWord": 169858692,
+        "seatSwap": false
+      },
+      {
+        "seed": 4061490729,
+        "firstWord": 1336598380,
+        "seatSwap": false
+      },
+      {
+        "seed": 1106471299,
+        "firstWord": 3431042015,
+        "seatSwap": false
+      },
+      {
+        "seed": 1952576008,
+        "firstWord": 3132617810,
+        "seatSwap": false
+      },
+      {
+        "seed": 1104240962,
+        "firstWord": 3241766440,
+        "seatSwap": false
+      },
+      {
+        "seed": 4093661425,
+        "firstWord": 3365144350,
+        "seatSwap": true
+      },
+      {
+        "seed": 312227953,
+        "firstWord": 1056118122,
+        "seatSwap": false
+      },
+      {
+        "seed": 526849417,
+        "firstWord": 3188223510,
+        "seatSwap": true
+      },
+      {
+        "seed": 1475415718,
+        "firstWord": 2417605021,
+        "seatSwap": false
+      },
+      {
+        "seed": 2031479426,
+        "firstWord": 4169676773,
+        "seatSwap": false
+      },
+      {
+        "seed": 3919393586,
+        "firstWord": 2232059324,
+        "seatSwap": false
+      },
+      {
+        "seed": 2122531931,
+        "firstWord": 3288214868,
+        "seatSwap": true
+      },
+      {
+        "seed": 1313473762,
+        "firstWord": 1617337722,
+        "seatSwap": true
+      },
+      {
+        "seed": 2592312539,
+        "firstWord": 683693044,
+        "seatSwap": true
+      },
+      {
+        "seed": 1106761503,
+        "firstWord": 719191314,
+        "seatSwap": false
+      },
+      {
+        "seed": 3982402041,
+        "firstWord": 1046939848,
+        "seatSwap": false
+      },
+      {
+        "seed": 337883776,
+        "firstWord": 3767215243,
+        "seatSwap": true
+      },
+      {
+        "seed": 3034010815,
+        "firstWord": 1766763245,
+        "seatSwap": false
+      },
+      {
+        "seed": 164500719,
+        "firstWord": 3044759039,
+        "seatSwap": true
+      },
+      {
+        "seed": 3071465532,
+        "firstWord": 2869341394,
+        "seatSwap": false
+      },
+      {
+        "seed": 1931138355,
+        "firstWord": 3717003513,
+        "seatSwap": false
+      },
+      {
+        "seed": 3378245963,
+        "firstWord": 3588837197,
+        "seatSwap": false
+      },
+      {
+        "seed": 2074163652,
+        "firstWord": 3481628136,
+        "seatSwap": true
+      },
+      {
+        "seed": 4215205260,
+        "firstWord": 1236860553,
+        "seatSwap": true
+      },
+      {
+        "seed": 3458824460,
+        "firstWord": 2831754558,
+        "seatSwap": true
+      },
+      {
+        "seed": 149177655,
+        "firstWord": 1313903150,
+        "seatSwap": false
+      },
+      {
+        "seed": 4274258456,
+        "firstWord": 873641050,
+        "seatSwap": true
+      },
+      {
+        "seed": 2929767270,
+        "firstWord": 3797646142,
+        "seatSwap": true
+      },
+      {
+        "seed": 4085551287,
+        "firstWord": 1943935298,
+        "seatSwap": false
+      },
+      {
+        "seed": 515921359,
+        "firstWord": 3460055386,
+        "seatSwap": false
+      },
+      {
+        "seed": 1211177771,
+        "firstWord": 1411879106,
+        "seatSwap": true
+      },
+      {
+        "seed": 2378072480,
+        "firstWord": 3243969709,
+        "seatSwap": false
+      },
+      {
+        "seed": 3328021903,
+        "firstWord": 1332420960,
+        "seatSwap": false
+      },
+      {
+        "seed": 3937217620,
+        "firstWord": 1064305806,
+        "seatSwap": true
+      },
+      {
+        "seed": 786936281,
+        "firstWord": 300230694,
+        "seatSwap": false
+      },
+      {
+        "seed": 1935617867,
+        "firstWord": 138634054,
+        "seatSwap": false
+      },
+      {
+        "seed": 1539663198,
+        "firstWord": 904267195,
+        "seatSwap": false
+      },
+      {
+        "seed": 512563560,
+        "firstWord": 388001215,
+        "seatSwap": true
+      },
+      {
+        "seed": 1222732038,
+        "firstWord": 2015604800,
+        "seatSwap": false
+      },
+      {
+        "seed": 2244941495,
+        "firstWord": 1468100602,
+        "seatSwap": false
+      },
+      {
+        "seed": 3480901481,
+        "firstWord": 2741100981,
+        "seatSwap": true
+      },
+      {
+        "seed": 1879751368,
+        "firstWord": 1485877493,
+        "seatSwap": true
+      },
+      {
+        "seed": 2630410294,
+        "firstWord": 405180374,
+        "seatSwap": true
+      },
+      {
+        "seed": 1195941707,
+        "firstWord": 1269522696,
+        "seatSwap": false
+      },
+      {
+        "seed": 472975196,
+        "firstWord": 3953593705,
+        "seatSwap": true
+      },
+      {
+        "seed": 1767669686,
+        "firstWord": 2381048393,
+        "seatSwap": true
+      },
+      {
+        "seed": 1646192295,
+        "firstWord": 2355174307,
+        "seatSwap": false
+      },
+      {
+        "seed": 2656926715,
+        "firstWord": 3205571137,
+        "seatSwap": true
+      },
+      {
+        "seed": 2322264789,
+        "firstWord": 1753888606,
+        "seatSwap": true
+      },
+      {
+        "seed": 4283256579,
+        "firstWord": 640576820,
+        "seatSwap": true
+      }
+    ],
+    "B": [
+      {
+        "seed": 4144996529,
+        "firstWord": 3589331068,
+        "seatSwap": false
+      },
+      {
+        "seed": 323832828,
+        "firstWord": 1431095922,
+        "seatSwap": false
+      },
+      {
+        "seed": 1694439699,
+        "firstWord": 3835015861,
+        "seatSwap": false
+      },
+      {
+        "seed": 1297916433,
+        "firstWord": 2621444157,
+        "seatSwap": false
+      },
+      {
+        "seed": 3114754621,
+        "firstWord": 3069453191,
+        "seatSwap": false
+      },
+      {
+        "seed": 2962816103,
+        "firstWord": 1431790366,
+        "seatSwap": true
+      },
+      {
+        "seed": 1441447303,
+        "firstWord": 2908505231,
+        "seatSwap": true
+      },
+      {
+        "seed": 3089740263,
+        "firstWord": 1198052248,
+        "seatSwap": false
+      },
+      {
+        "seed": 2820509977,
+        "firstWord": 229413017,
+        "seatSwap": false
+      },
+      {
+        "seed": 1550397193,
+        "firstWord": 2351513598,
+        "seatSwap": true
+      },
+      {
+        "seed": 555226264,
+        "firstWord": 521081831,
+        "seatSwap": true
+      },
+      {
+        "seed": 3229710850,
+        "firstWord": 3299822935,
+        "seatSwap": false
+      },
+      {
+        "seed": 88446289,
+        "firstWord": 3124482440,
+        "seatSwap": false
+      },
+      {
+        "seed": 877181871,
+        "firstWord": 3884491009,
+        "seatSwap": false
+      },
+      {
+        "seed": 1199566419,
+        "firstWord": 2699099418,
+        "seatSwap": true
+      },
+      {
+        "seed": 3458198377,
+        "firstWord": 1648719531,
+        "seatSwap": false
+      },
+      {
+        "seed": 3012584954,
+        "firstWord": 1579192233,
+        "seatSwap": false
+      },
+      {
+        "seed": 2260784912,
+        "firstWord": 3552070239,
+        "seatSwap": false
+      },
+      {
+        "seed": 2155293423,
+        "firstWord": 1008432552,
+        "seatSwap": true
+      },
+      {
+        "seed": 2888357035,
+        "firstWord": 119754581,
+        "seatSwap": true
+      },
+      {
+        "seed": 3498624213,
+        "firstWord": 2671867764,
+        "seatSwap": false
+      },
+      {
+        "seed": 2397417540,
+        "firstWord": 3810839968,
+        "seatSwap": false
+      },
+      {
+        "seed": 3648698073,
+        "firstWord": 1466745370,
+        "seatSwap": false
+      },
+      {
+        "seed": 2479550196,
+        "firstWord": 1280409077,
+        "seatSwap": true
+      },
+      {
+        "seed": 1542607792,
+        "firstWord": 1928187776,
+        "seatSwap": true
+      },
+      {
+        "seed": 3566009261,
+        "firstWord": 2400235948,
+        "seatSwap": false
+      },
+      {
+        "seed": 569812409,
+        "firstWord": 2918079634,
+        "seatSwap": true
+      },
+      {
+        "seed": 523231131,
+        "firstWord": 1698920618,
+        "seatSwap": false
+      },
+      {
+        "seed": 3422049917,
+        "firstWord": 798977453,
+        "seatSwap": true
+      },
+      {
+        "seed": 4187916616,
+        "firstWord": 291608729,
+        "seatSwap": false
+      },
+      {
+        "seed": 1432013481,
+        "firstWord": 4262377138,
+        "seatSwap": false
+      },
+      {
+        "seed": 1120844519,
+        "firstWord": 1229064252,
+        "seatSwap": false
+      },
+      {
+        "seed": 1308631134,
+        "firstWord": 2902444598,
+        "seatSwap": true
+      },
+      {
+        "seed": 2595929628,
+        "firstWord": 2284716730,
+        "seatSwap": false
+      },
+      {
+        "seed": 691839386,
+        "firstWord": 3779569933,
+        "seatSwap": true
+      },
+      {
+        "seed": 240612436,
+        "firstWord": 2984131605,
+        "seatSwap": false
+      },
+      {
+        "seed": 3872709807,
+        "firstWord": 143120335,
+        "seatSwap": false
+      },
+      {
+        "seed": 912708012,
+        "firstWord": 1787558757,
+        "seatSwap": false
+      },
+      {
+        "seed": 1705498934,
+        "firstWord": 4052896079,
+        "seatSwap": true
+      },
+      {
+        "seed": 518205278,
+        "firstWord": 3982021346,
+        "seatSwap": true
+      },
+      {
+        "seed": 1354877551,
+        "firstWord": 3841396037,
+        "seatSwap": true
+      },
+      {
+        "seed": 474682722,
+        "firstWord": 2093059617,
+        "seatSwap": true
+      },
+      {
+        "seed": 1023027312,
+        "firstWord": 1517917563,
+        "seatSwap": true
+      },
+      {
+        "seed": 772515447,
+        "firstWord": 2443357197,
+        "seatSwap": true
+      },
+      {
+        "seed": 793895981,
+        "firstWord": 1066480489,
+        "seatSwap": true
+      },
+      {
+        "seed": 1106000888,
+        "firstWord": 1313941242,
+        "seatSwap": false
+      },
+      {
+        "seed": 2844285795,
+        "firstWord": 2714650034,
+        "seatSwap": false
+      },
+      {
+        "seed": 3825659180,
+        "firstWord": 4001668896,
+        "seatSwap": false
+      },
+      {
+        "seed": 547764395,
+        "firstWord": 3059761869,
+        "seatSwap": false
+      },
+      {
+        "seed": 4151963557,
+        "firstWord": 2099375272,
+        "seatSwap": false
+      }
+    ],
+    "Final": [
+      {
+        "seed": 2456528071,
+        "firstWord": 833527610,
+        "seatSwap": false
+      },
+      {
+        "seed": 1946698356,
+        "firstWord": 1543756592,
+        "seatSwap": true
+      },
+      {
+        "seed": 643554489,
+        "firstWord": 1763030153,
+        "seatSwap": true
+      },
+      {
+        "seed": 3604567638,
+        "firstWord": 3444409772,
+        "seatSwap": true
+      },
+      {
+        "seed": 947818021,
+        "firstWord": 2611642796,
+        "seatSwap": false
+      },
+      {
+        "seed": 2370647035,
+        "firstWord": 3211595275,
+        "seatSwap": false
+      },
+      {
+        "seed": 535927097,
+        "firstWord": 1240315857,
+        "seatSwap": false
+      },
+      {
+        "seed": 1042370780,
+        "firstWord": 2706245556,
+        "seatSwap": false
+      },
+      {
+        "seed": 2706127239,
+        "firstWord": 1512360229,
+        "seatSwap": false
+      },
+      {
+        "seed": 3873910374,
+        "firstWord": 2996124723,
+        "seatSwap": true
+      },
+      {
+        "seed": 1643398226,
+        "firstWord": 4263450076,
+        "seatSwap": true
+      },
+      {
+        "seed": 3577458476,
+        "firstWord": 1342387044,
+        "seatSwap": false
+      },
+      {
+        "seed": 2538943636,
+        "firstWord": 4036550937,
+        "seatSwap": true
+      },
+      {
+        "seed": 1169433788,
+        "firstWord": 165809612,
+        "seatSwap": true
+      },
+      {
+        "seed": 567330118,
+        "firstWord": 199133287,
+        "seatSwap": true
+      },
+      {
+        "seed": 2452396124,
+        "firstWord": 3412737444,
+        "seatSwap": false
+      },
+      {
+        "seed": 143810859,
+        "firstWord": 1539394880,
+        "seatSwap": false
+      },
+      {
+        "seed": 2674865158,
+        "firstWord": 549994214,
+        "seatSwap": false
+      },
+      {
+        "seed": 4256431645,
+        "firstWord": 3578185753,
+        "seatSwap": true
+      },
+      {
+        "seed": 4106919796,
+        "firstWord": 3886381669,
+        "seatSwap": false
+      },
+      {
+        "seed": 3198484552,
+        "firstWord": 2726417706,
+        "seatSwap": false
+      },
+      {
+        "seed": 4050910247,
+        "firstWord": 2898421503,
+        "seatSwap": true
+      },
+      {
+        "seed": 699662101,
+        "firstWord": 2610717672,
+        "seatSwap": true
+      },
+      {
+        "seed": 2227455415,
+        "firstWord": 3193324039,
+        "seatSwap": false
+      },
+      {
+        "seed": 3429772418,
+        "firstWord": 1869432435,
+        "seatSwap": true
+      },
+      {
+        "seed": 100382498,
+        "firstWord": 341808198,
+        "seatSwap": true
+      },
+      {
+        "seed": 1683492661,
+        "firstWord": 2702925309,
+        "seatSwap": true
+      },
+      {
+        "seed": 3609985454,
+        "firstWord": 1382381379,
+        "seatSwap": false
+      },
+      {
+        "seed": 1897580284,
+        "firstWord": 2344224993,
+        "seatSwap": false
+      },
+      {
+        "seed": 1793958008,
+        "firstWord": 3929822281,
+        "seatSwap": false
+      },
+      {
+        "seed": 2921171851,
+        "firstWord": 2372635095,
+        "seatSwap": false
+      },
+      {
+        "seed": 3201179183,
+        "firstWord": 3342965088,
+        "seatSwap": true
+      },
+      {
+        "seed": 2747548085,
+        "firstWord": 2247854230,
+        "seatSwap": false
+      },
+      {
+        "seed": 1142897018,
+        "firstWord": 2715601559,
+        "seatSwap": false
+      },
+      {
+        "seed": 2739895314,
+        "firstWord": 4124642677,
+        "seatSwap": false
+      },
+      {
+        "seed": 684298391,
+        "firstWord": 400877910,
+        "seatSwap": true
+      },
+      {
+        "seed": 2197253138,
+        "firstWord": 2217430528,
+        "seatSwap": false
+      },
+      {
+        "seed": 762894784,
+        "firstWord": 3215519092,
+        "seatSwap": false
+      },
+      {
+        "seed": 3723774775,
+        "firstWord": 2285345985,
+        "seatSwap": false
+      },
+      {
+        "seed": 1646786088,
+        "firstWord": 1513626649,
+        "seatSwap": true
+      },
+      {
+        "seed": 2070869937,
+        "firstWord": 691144173,
+        "seatSwap": true
+      },
+      {
+        "seed": 888308298,
+        "firstWord": 1016363886,
+        "seatSwap": false
+      },
+      {
+        "seed": 1787726427,
+        "firstWord": 3006234275,
+        "seatSwap": true
+      },
+      {
+        "seed": 3905349979,
+        "firstWord": 2760280319,
+        "seatSwap": false
+      },
+      {
+        "seed": 2286955666,
+        "firstWord": 1225224036,
+        "seatSwap": false
+      },
+      {
+        "seed": 3004339341,
+        "firstWord": 2707683903,
+        "seatSwap": false
+      },
+      {
+        "seed": 1276826269,
+        "firstWord": 3197465816,
+        "seatSwap": false
+      },
+      {
+        "seed": 3309797971,
+        "firstWord": 2715311148,
+        "seatSwap": true
+      },
+      {
+        "seed": 1039026426,
+        "firstWord": 3945113551,
+        "seatSwap": true
+      },
+      {
+        "seed": 1434189459,
+        "firstWord": 223652542,
+        "seatSwap": false
+      }
+    ]
+  }
+}

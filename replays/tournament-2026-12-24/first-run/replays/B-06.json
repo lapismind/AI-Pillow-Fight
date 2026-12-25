@@ -1,0 +1,640 @@
+{
+  "version": 1,
+  "rulesVersion": "2.2.5",
+  "seed": 2962816103,
+  "options": {
+    "names": [
+      "Gemini",
+      "Claude",
+      "Grok"
+    ],
+    "first": 1,
+    "seatSwap": true,
+    "qualify": 2
+  },
+  "actions": [
+    {
+      "kind": "melee",
+      "direction": -1,
+      "charge": 15
+    },
+    {
+      "kind": "balloon",
+      "platform": "leftSofa",
+      "x": 385
+    },
+    {
+      "kind": "pass"
+    },
+    {
+      "kind": "balloon",
+      "platform": "center",
+      "x": 1015
+    },
+    {
+      "kind": "pass"
+    },
+    {
+      "kind": "melee",
+      "direction": -1,
+      "charge": 15
+    },
+    {
+      "kind": "balloon",
+      "platform": "center",
+      "x": 937
+    },
+    {
+      "kind": "melee",
+      "direction": 1,
+      "charge": 75
+    },
+    {
+      "kind": "balloon",
+      "platform": "left",
+      "x": 120
+    },
+    {
+      "kind": "shield",
+      "direction": 1
+    },
+    {
+      "kind": "pass"
+    },
+    {
+      "kind": "melee",
+      "direction": -1,
+      "charge": 15
+    },
+    {
+      "kind": "balloon",
+      "platform": "rightSofa",
+      "x": 1415
+    },
+    {
+      "kind": "pass"
+    },
+    {
+      "kind": "balloon",
+      "platform": "floor",
+      "x": 42
+    },
+    {
+      "kind": "pass"
+    },
+    {
+      "kind": "balloon",
+      "platform": "leftInner",
+      "x": 605
+    },
+    {
+      "kind": "melee",
+      "direction": -1,
+      "charge": 15
+    },
+    {
+      "kind": "balloon",
+      "platform": "leftSofa",
+      "x": 385
+    },
+    {
+      "kind": "pass"
+    },
+    {
+      "kind": "balloon",
+      "platform": "centerHigh",
+      "x": 1075
+    },
+    {
+      "kind": "throw",
+      "weapon": "rice",
+      "direction": -1,
+      "angle": 15,
+      "power": 55
+    },
+    {
+      "kind": "balloon",
+      "platform": "floor",
+      "x": 1485
+    },
+    {
+      "kind": "melee",
+      "direction": -1,
+      "charge": 15
+    },
+    {
+      "kind": "balloon",
+      "platform": "rightSofa",
+      "x": 1415
+    },
+    {
+      "kind": "pass"
+    },
+    {
+      "kind": "balloon",
+      "platform": "floor",
+      "x": 1758
+    },
+    {
+      "kind": "pass"
+    },
+    {
+      "kind": "balloon",
+      "platform": "floor",
+      "x": 1100
+    },
+    {
+      "kind": "melee",
+      "direction": 1,
+      "charge": 15
+    },
+    {
+      "kind": "balloon",
+      "platform": "center",
+      "x": 785
+    },
+    {
+      "kind": "pass"
+    },
+    {
+      "kind": "balloon",
+      "platform": "rightSofa",
+      "x": 1415
+    },
+    {
+      "kind": "throw",
+      "weapon": "rice",
+      "direction": -1,
+      "angle": 15,
+      "power": 20
+    },
+    {
+      "kind": "balloon",
+      "platform": "rightInner",
+      "x": 1425
+    },
+    {
+      "kind": "melee",
+      "direction": -1,
+      "charge": 15
+    },
+    {
+      "kind": "balloon",
+      "platform": "left",
+      "x": 245
+    },
+    {
+      "kind": "pass"
+    },
+    {
+      "kind": "balloon",
+      "platform": "floor",
+      "x": 700
+    },
+    {
+      "kind": "pass"
+    },
+    {
+      "kind": "balloon",
+      "platform": "floor",
+      "x": 1758
+    },
+    {
+      "kind": "melee",
+      "direction": -1,
+      "charge": 15
+    },
+    {
+      "kind": "balloon",
+      "platform": "leftSofa",
+      "x": 635
+    },
+    {
+      "kind": "pass"
+    },
+    {
+      "kind": "balloon",
+      "platform": "left",
+      "x": 120
+    },
+    {
+      "kind": "pass"
+    },
+    {
+      "kind": "balloon",
+      "platform": "floor",
+      "x": 1100
+    },
+    {
+      "kind": "melee",
+      "direction": -1,
+      "charge": 15
+    },
+    {
+      "kind": "balloon",
+      "platform": "center",
+      "x": 1015
+    },
+    {
+      "kind": "throw",
+      "weapon": "token",
+      "direction": 1,
+      "angle": 85,
+      "power": 20
+    },
+    {
+      "kind": "balloon",
+      "platform": "floor",
+      "x": 1485
+    },
+    {
+      "kind": "airstrike",
+      "weapon": "spring",
+      "x": 1124
+    },
+    {
+      "kind": "balloon",
+      "platform": "leftInner",
+      "x": 490
+    },
+    {
+      "kind": "melee",
+      "direction": 1,
+      "charge": 15
+    },
+    {
+      "kind": "balloon",
+      "platform": "leftSofa",
+      "x": 635
+    },
+    {
+      "kind": "pass"
+    },
+    {
+      "kind": "balloon",
+      "platform": "center",
+      "x": 900
+    },
+    {
+      "kind": "throw",
+      "weapon": "rice",
+      "direction": -1,
+      "angle": 65,
+      "power": 20
+    },
+    {
+      "kind": "balloon",
+      "platform": "right",
+      "x": 1680
+    },
+    {
+      "kind": "melee",
+      "direction": -1,
+      "charge": 15
+    },
+    {
+      "kind": "balloon",
+      "platform": "left",
+      "x": 245
+    },
+    {
+      "kind": "throw",
+      "weapon": "token",
+      "direction": 1,
+      "angle": 15,
+      "power": 80
+    },
+    {
+      "kind": "throw",
+      "weapon": "token",
+      "direction": 1,
+      "angle": 55,
+      "power": 45
+    },
+    {
+      "kind": "balloon",
+      "platform": "floor",
+      "x": 315
+    },
+    {
+      "kind": "melee",
+      "direction": -1,
+      "charge": 15
+    },
+    {
+      "kind": "balloon",
+      "platform": "floor",
+      "x": 42
+    },
+    {
+      "kind": "shield",
+      "direction": 1
+    },
+    {
+      "kind": "pass"
+    },
+    {
+      "kind": "throw",
+      "weapon": "rice",
+      "direction": -1,
+      "angle": 15,
+      "power": 80
+    },
+    {
+      "kind": "balloon",
+      "platform": "center",
+      "x": 822
+    },
+    {
+      "kind": "melee",
+      "direction": 1,
+      "charge": 100
+    },
+    {
+      "kind": "balloon",
+      "platform": "center",
+      "x": 948
+    },
+    {
+      "kind": "melee",
+      "direction": 1,
+      "charge": 75
+    },
+    {
+      "kind": "balloon",
+      "platform": "left",
+      "x": 120
+    },
+    {
+      "kind": "pass"
+    },
+    {
+      "kind": "throw",
+      "weapon": "token",
+      "direction": 1,
+      "angle": 15,
+      "power": 20
+    },
+    {
+      "kind": "balloon",
+      "platform": "center",
+      "x": 857
+    },
+    {
+      "kind": "melee",
+      "direction": -1,
+      "charge": 75
+    },
+    {
+      "kind": "balloon",
+      "platform": "center",
+      "x": 971
+    },
+    {
+      "kind": "melee",
+      "direction": -1,
+      "charge": 100
+    },
+    {
+      "kind": "balloon",
+      "platform": "rightInner",
+      "x": 1425
+    },
+    {
+      "kind": "melee",
+      "direction": -1,
+      "charge": 15
+    },
+    {
+      "kind": "balloon",
+      "platform": "leftSofa",
+      "x": 635
+    },
+    {
+      "kind": "pass"
+    },
+    {
+      "kind": "throw",
+      "weapon": "token",
+      "direction": 1,
+      "angle": 65,
+      "power": 20
+    },
+    {
+      "kind": "balloon",
+      "platform": "center",
+      "x": 936
+    },
+    {
+      "kind": "melee",
+      "direction": 1,
+      "charge": 75
+    },
+    {
+      "kind": "balloon",
+      "platform": "rightSofa",
+      "x": 1415
+    },
+    {
+      "kind": "pass"
+    },
+    {
+      "kind": "balloon",
+      "platform": "floor",
+      "x": 1758
+    },
+    {
+      "kind": "pass"
+    }
+  ],
+  "stateHashes": [
+    "83ed438c9b4f90ca4ff2298ddaaf988de3bfbca5714735c646afcc5358aa8e84",
+    "5d79b035c529bade8c9f2b73d1b517e8b09ffa4ae7cc2a0b12eb0626be5e6dbe",
+    "8e1d0d6d3e1e171e8fd95037074ce435ec4f2b77f9cf0085fb6e8537d2947157",
+    "6a8cc959d01480e39c63b4fc45a9ddc49f67e48f7b284bcffaf82bc5ea36167f",
+    "cdab4b575ce8f4944de9e844b86a5abc950935db453d6df6bbb66270d0352d2b",
+    "60b22bb6cc01d400a79bc7dfff27ead101b4944a7355218be98d75f1e866acf2",
+    "ad73986ebbe9039fd4249e2fe2a14967b8843d92bc6c7e131fc33faea662f8e6",
+    "5482048ea9a48fac428e8863c19f0bc0a83479d3ce0d3bab914c0fa200ac3975",
+    "0f0e8eb8d9650fdfba02298df57d3f27ea05ca45db6653dceb98402c0a487d4c",
+    "ea7772f2380d868efdafe3b412c6522525d4aa725dfa9c4f4ced654793f61ea7",
+    "07089850be6356187ba78af95842ff13d797efe010c188b19dbc90bd31e429fd",
+    "880f003825bb11da1274af9495b2ca07ab34af6d935f5586cfc44db8fb0a52c6",
+    "ae62280060a363dc8a82ed7e778b46c1a19cc68f22eeeb9ffbf66e838a7926c7",
+    "5dc1716eeed40157adbdd6e292eeabbcd027458e87bc07aa074b3ed928fc52fb",
+    "b934be690b271cb4765b4d9b10f41a100081a4e0cdd6a99a44199f0f686ce2de",
+    "a3db11aef5938e04fa295429f8934a9c4b4bdc2aab2f5a35327d26947f75e599",
+    "7540f32bfbc346d9499cb331cb7d42be14d57a3878b7d1fde06c4050e7505ac7",
+    "4efa1e0220d4a790cbd1bf6a90b2a672984f2e75d7710ed780f604eb90b7cfbf",
+    "9a744d1998fda952222604fec253a34e630213b96aa17406f0bebb6b69679147",
+    "2ca6529a82457f4932d65fbaf9910339e4e6050bcc0987bc0ca4acfd1ba097f7",
+    "fd3fb958c826404884c91a845d7e9b527f4b6fc7e8786ad7d7e5cd9931276e08",
+    "cce66bfc7eec6c6d37c56578c2bffc82ef47eab3b5f886094af36cc7c89d0b3c",
+    "bde311a4993a85833f105dccaa2be11e86831e11b6d6f7158e5de4f3229f4f03",
+    "f5fad143c18e4cf514c8750118e1163fc9c631482c4ad62c4f3ee575f98db9a3",
+    "37cd85a92a9cf8f8d99204ebadcf5064030c00f54510d1c20e452914fd9c475b",
+    "7c1f2d6cc97bd41547bf9e41e2c85517a978c9b534bd020696c6d8c3956725c9",
+    "00f479ef176a272171ce6d4fe023101ec3a2a44078d599d476082a2fa948f405",
+    "8fd495e25e9c8b4d6a29a42bfcf969c885e0980d6deb7c94b8a4c1e05d0e3071",
+    "507574bc33c213dd58d96a0adae438312ad57be8a0795e694a457b0eccab5e42",
+    "aa122fbac409b77721b9b6e78b628fc3649c1abd23dd70cc8ad6504b564f77ce",
+    "c5f1fa2ba43be482839058ae22d3267f901ecb58d88e17ed58d4257d711f87d1",
+    "f5dab4bf6b440933293c8e9a05a480e0634ddcc347e73fcb6f4bd2b2529d2040",
+    "f2515fdd7f16e1882f02954f96727bbb8617c628717e4f1e7b29f368487a1385",
+    "499cfb855b85c9007d7cec83d321552436dfb361a082e63bf87f44180d997205",
+    "922ddf0b9daa0f1d5037892c1016dd67b73c41a14728607947db03208afbb767",
+    "c548638ac7dd61a4f149c4d8bba9cc222545ad4aa68d0251aec54619566c7643",
+    "0bea35b69720b66e3dc921d12eb8be11ef0aa1492035543ed8dad72a24de240c",
+    "482d3e6731ff287c3744804e1aa13ac80a7031ddd8af3e243de6fcfe513e0ebc",
+    "2b60bb1423c976379357566418cbc91782ad0e60ac5d3713637bd2fc23dd018b",
+    "27efe1954be8496a7eaa8de6a19f3001c62676f5c8dc37a70ca3a9bcd1026901",
+    "d6d640dab6c0517c3b42fd87843e8896d42c58ebe638613b4205b3658a0b8e88",
+    "fae07884b4b3fcf72f8397e56fe25dec592093faaac783d09bfc2de175249c28",
+    "a2717da78d96cc95b9c4bc5838a547f4a00b5cea18b45d411c450f0fdf8137f7",
+    "cffd312397d8459ef53ead669babb07e9b4e443a0e90c3c739a7402d1902b1d2",
+    "2dfff2783eeaacc97ba239be74ebeabf5a56495cd7402f05eca68308face7ead",
+    "265e9955a1a74ae3b4010ad9d6f3ea2642baeecc29942a45cba62eca1e1969e6",
+    "980cfaabcd8e8703cc283a26948ee7413e401b01f7c8ed922a9962c74f2cd871",
+    "d15b52e6bfe94013344a6478d55e8ae0e4c54ed154526d87f22f646a21f5293d",
+    "14c83ac2cb34809fe516c849aa7c8a0bb7c78b1d9977cadd32925a3b400f76d1",
+    "f2d768cc2c543aa897d60c7d01a7632b587b4be5fad6e18f2b3b71507a33cad6",
+    "ac477f3c6d3d112d4256f0d37119e4e9686e1350f995e43f9cd02a916ce29ef3",
+    "9ba3c704c0b60b200a37e2ea944309e33751ab35c37113a790bea467a3f2faa9",
+    "c5e88f2e0b5224b13d47c87779fe434dc0f6185f781273c53a00ea6add709602",
+    "c6d78c12710305778a552750101cff854928bc40d9f6d69b4b1170616b659003",
+    "ed3ee49186636a793de5a5a71e150135eb4de0d1ef5de36420b93c46c65dc939",
+    "49d365d70e7f5ad8946b5b9aa0a894d0ddf65ef696029322762022b231c4bea8",
+    "04c632ce2977b45d6528c73f1fac48570aa9d0c41fcc5c45a317644525279030",
+    "60356da2e2d3950a86c1fb9b4206ac8dd8d7c14ec41f748ac52e29d8267cf411",
+    "ecff4f93fc1f86b7244dc76610707671930118ccfa5311e5f8acff4b67db71f4",
+    "bf043eee7f3889417cfe49f739f56534446bc646ecc4333e1ca0ab6ae8ffc824",
+    "c0615cee90626ac32306bab95ee34dbd0e5c78e2a0cb0de7b9f8effffe68bc2a",
+    "18f9bb102a8b337eb5281ff755a9386cde9f470be380e946324de5188da1f16f",
+    "4e2dc568c2de219cc5f3d0da3d9aee47e9599734b44443b6d500c41bfc9cbfe0",
+    "6c77dea84dd7b121f55ec66c01ec39bff4e36d85a41d685d90b440ee4993bdfb",
+    "673566bc28679d39cb689c97a331d6e5c2de3e4ccdd1e00c0d764408a3db8e38",
+    "e7610a7833109518b6fb37ca288178daa72b267ea19b8064b8df8ca7a90206b8",
+    "1f0f8343b1bf629643960ed13d3df1f237cc24d35ccafc478a9a470dcb35219d",
+    "4c7eceb6569adeea89629a07ad9ae0a805d345b510213e92b5d701114f362479",
+    "60863d445b2d125a9226f4266416b0526e32c44f1f4592d4ee5fa51d07664843",
+    "2bca2aace89d16518070e343baa42cf2d6ad3246e3c777aaf0be49ad43d5869b",
+    "dddd3c172783e87b3a9ecfad94158711f348b67545a6dcd30b45c18aa0eae8cd",
+    "b4c09d416603b46918c9ed84374deba844881d756d39c0130ddab008b6256357",
+    "6b2dd53ba707c8fe3fbc026d7389b32c92bf442ca033a908abe149b07b8ef1f7",
+    "741d187b3e2676fc29d54f0bb5a42f18ca6ba463664f4b2b2f690162c1023337",
+    "b6411a7577184eafeb8c8694c3b48adefa49e9ce210966d52fd6a7e140a36a08",
+    "a5da4c5e602756610fdc876d211c992ac7ad604f0ed8a8766a609b62fd2bd540",
+    "120853b834537a900ef55051a48d40e8fec6ffa7762d3fd735039a69e05b756f",
+    "27bcfd11b27abc2726273d53b3286e6c62cc5963c16d10839e7ace0a32008c03",
+    "a4c44c1af3c858b8b6d0d8cc41d775f4042bfcc65c4d6fcb04ac1c871206f9bd",
+    "df674ce1fcada1ddc39d25a14acd3d636ef153b3f8be89c1b39c2518a4b4b644",
+    "625f94b6c84b02ed44cfd7962391a53de4b4aa7d84212b5327a1346c4a16a91c",
+    "a991d504d3c36c2a105767042024b0c6c77f1bc1858aff453051d69e8271b3cc",
+    "89afe6dfc1234198df0146d1f5fabc0a9d180390ca63ca8da43834a33ca035a4",
+    "5c3b5967a986a2290905a17bc2b14efbbe84d60cd2f0ec69918802c753b8c4d9",
+    "c2e40fbfbaaf20578abf67a8203e0899b5e51169c69451ccea8903dc6e38da16",
+    "92eb721918b03b9249b1c442b1dd5d756138e8c28c06af8cf87133931177e259",
+    "c3e7bbe569421ba5a5bc4c53fa62c1901787cc5cdad9585dccb401748b29f72e",
+    "47789dd368014633af95d6e32ec8fba574cc3ce8234a2e7d64c9f9925e4f9a71",
+    "bd913e20f2cee383799a4e7d5d0bab2099db03b2c932721a291c88e952b31610",
+    "6b55582816297ff4bc85f8d2565f59514932616b605c90742c36822e42b158bc",
+    "2fa522fa2d54752b060be5ada0ab4d648876e750b8e8f1bb0298763c9488344c",
+    "e27591c5054016f5bc76536007cadce9fa2189824923772443e941ea8baf85c0"
+  ],
+  "result": {
+    "winner": "draw",
+    "turn": 48,
+    "players": [
+      {
+        "id": 0,
+        "name": "Gemini",
+        "x": 1758,
+        "y": 830,
+        "hp": 95,
+        "maxHp": 100,
+        "balloons": 0,
+        "tokens": 0,
+        "springs": 0,
+        "stickies": 0,
+        "shields": 0,
+        "rice": 0,
+        "guard": 30,
+        "guardDirection": 1,
+        "stuck": 0,
+        "damageDealt": 150,
+        "alive": true
+      },
+      {
+        "id": 1,
+        "name": "Claude",
+        "x": 900.495,
+        "y": 700,
+        "hp": 54,
+        "maxHp": 100,
+        "balloons": 0,
+        "tokens": 1,
+        "springs": 0,
+        "stickies": 1,
+        "shields": 0,
+        "rice": 2,
+        "guard": 0,
+        "guardDirection": 1,
+        "stuck": 0,
+        "damageDealt": 57,
+        "alive": true
+      },
+      {
+        "id": 2,
+        "name": "Grok",
+        "x": 1415,
+        "y": 705,
+        "hp": 49,
+        "maxHp": 100,
+        "balloons": 0,
+        "tokens": 0,
+        "springs": 0,
+        "stickies": 0,
+        "shields": 0,
+        "rice": 0,
+        "guard": 30,
+        "guardDirection": 1,
+        "stuck": 0,
+        "damageDealt": 69,
+        "alive": true
+      }
+    ],
+    "damage": [
+      150,
+      57,
+      69
+    ],
+    "winners": [],
+    "placements": [
+      [
+        0,
+        1,
+        2
+      ]
+    ],
+    "qualifiers": [],
+    "tiebreaks": [],
+    "resolved": false,
+    "resultReason": "turn-limit",
+    "unresolvedSlots": 2,
+    "replayCandidates": [
+      0,
+      1,
+      2
+    ]
+  },
+  "stats": {
+    "shots": 29,
+    "hits": 15,
+    "balloonMoves": 41,
+    "damage": [
+      150,
+      57,
+      69
+    ]
+  }
+}
